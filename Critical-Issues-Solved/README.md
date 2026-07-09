@@ -13,6 +13,8 @@ Critical-Issues-Solved/
   01-Service-Desk-Portal/
     README.md
     01-JWT-Refresh-Token-Concurrent-401-Issue.md
+    02-Duplicate-Ticket-Creation-Due-To-Double-Submit-And-Network-Retry.md
+    03-API-Timeout-During-Excel-Export-Of-Large-Ticket-Reports.md
 ```
 
 ## How To Add A New Issue
@@ -39,5 +41,4 @@ Follow this order in every issue:
 
 | Application | Issues |
 |---|---:|
-| Service Desk Portal | 1 |
-
+| Service Desk Portal | 3 |
